@@ -8,7 +8,7 @@ const renderClientAppShell = (title: string, description: string) => {
   const assetVersion = Math.random().toString(36).slice(2)
 
   return (
-    <html lang="en">
+    <html lang="en" class="h-full bg-slate-100">
       <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,7 +16,7 @@ const renderClientAppShell = (title: string, description: string) => {
         <meta name="description" content={description} />
         <link rel="stylesheet" href={`/app.css?v=${assetVersion}`} />
       </head>
-      <body className="min-h-screen bg-slate-100">
+      <body class="h-full">
         <main id="app-root" />
         <script type="module" src={`/app/app.js?v=${assetVersion}`} />
       </body>
