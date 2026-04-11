@@ -7,13 +7,9 @@ import { HomePage } from '../components/pages/HomePage'
 const siteRoute = new Hono<{ Bindings: Env }>()
 
 siteRoute.get('/', (c) => {
-  // Similar to `res.render(...)` in Express, but the JSX component stays in Hono.
-  const environment = c.env.ENVIRONMENT ?? 'unknown'
-  const apiKeyPresent = c.env.API_KEY ? 'yes' : 'no'
-
   return c.render(
     <HomeLayout title="Home">
-      <HomePage environment={environment} apiKeyPresent={apiKeyPresent} />
+      <HomePage />
     </HomeLayout>
   )
 })

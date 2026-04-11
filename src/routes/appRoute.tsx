@@ -14,9 +14,9 @@ const renderClientAppShell = (title: string, description: string) => {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{title}</title>
         <meta name="description" content={description} />
-        <link rel="stylesheet" href="/app.css" />
+        <link rel="stylesheet" href={`/app.css?v=${assetVersion}`} />
       </head>
-      <body className="min-h-screen bg-slate-100 text-slate-800 antialiased">
+      <body className="min-h-screen bg-slate-100">
         <main id="app-root" />
         <script type="module" src={`/app/app.js?v=${assetVersion}`} />
       </body>
