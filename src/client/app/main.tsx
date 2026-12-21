@@ -1,5 +1,5 @@
 import { render } from 'hono/jsx/dom'
-import { App } from './App'
+import App from './App'
 
 const rootElement = document.getElementById('app-root')
 

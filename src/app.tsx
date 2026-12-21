@@ -10,6 +10,10 @@ import { SiteLayout } from './components/layouts/SiteLayout'
 
 const app = new Hono<{ Bindings: Env }>()
 
+// built-in middleware: always append trailing slash to the end of the URL path
+import { trimTrailingSlash } from 'hono/trailing-slash'
+app.use(trimTrailingSlash());
+
 app.use(
   '*',
   jsxRenderer(({ children }) => {
